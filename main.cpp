@@ -56,6 +56,7 @@ void setup() {
     Serial.println(F("Помилка ініціалізації SSD1306"));
     for (;;);
   }
+  
   display.setTextColor(SSD1306_WHITE);
 }
 
